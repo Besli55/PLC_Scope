@@ -1,0 +1,5 @@
+PySide6>=6.6
+python-snap7>=1.3
+scapy>=2.5
+openpyxl
+pyinstaller>=6.0
